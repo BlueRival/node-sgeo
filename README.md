@@ -1,3 +1,7 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> This repository is BlueRival's fork of [soichih/node-sgeo](https://github.com/soichih/node-sgeo). Look there for the project itself.
+
 # Spherical coordinate library
 
 This library lets you compute distance, bearing, interpolations (mid points), and many other functions from a set of latitude / longitude pairs. 
@@ -152,4 +156,3 @@ Convert numeric degrees to deg/min/sec as a bearing
 ## Attribution
 
 Most of the code was originally written by Chris Veness at http://www.movable-type.co.uk/scripts/latlong.html
-
